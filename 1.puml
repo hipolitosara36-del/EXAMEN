@@ -1,0 +1,36 @@
+
+' Clase abstracta base
+abstract class Empleado_j07 {
+    - _RFC: float
+    - _apellidos: str
+    - _nombres: str
+    + mostrar_informacion(): str
+    + calcular_sueldo(): float
+}
+
+' Subclase EmpleadoVendedor
+class EmpleadoVendedor {
+    - montovendido: float
+    - tasacomision: float
+    + ingresos(): float
+    + bonificacion(): float
+    + descuento(): float
+    + calcular_sueldo(): float
+}
+
+' Subclase EmpleadoPermanente
+class EmpleadoPermanente {
+    - sueldo_base: float
+    - numero_seguro: str
+    + calcular_ingresos(): float
+    + calcular_descuento(): float
+    + calcular_sueldo(): float
+}
+
+EmpleadoVendedor --|> Empleado_j07
+EmpleadoPermanente --|> Empleado_j07
+
+
+'publico +
+'privado -
+'herencia --|>
